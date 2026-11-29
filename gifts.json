@@ -1,5 +1,15 @@
 [
  {
+  "keyword": "RIDA",
+  "ml": "റളീതു: 3 വരി, സ്വർഗത്തിലേക്ക്",
+  "en": "Radhitu: the 3 lines",
+  "link": "https://drive.google.com/file/d/1n-DSedB3xNuCujPZvZ7YGHslcvGUEIpV/view?usp=drivesdk",
+  "times": [
+   "2026-11-30T09:00:00+00:00",
+   "2026-12-13T09:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "NIYYA",
   "ml": "സാധാരണ കാര്യങ്ങൾ, പക്ഷേ ഇബാദത്ത്",
   "en": "",
@@ -7,26 +17,6 @@
   "times": [
    "2026-11-29T15:00:00+00:00",
    "2026-12-12T17:30:00+00:00"
-  ]
- },
- {
-  "keyword": "IBAD",
-  "ml": "ഇബാദുർറഹ്മാൻ: 12 അടയാളങ്ങൾ",
-  "en": "The 12 signs of the servants of the Most Merciful",
-  "link": "https://drive.google.com/file/d/1w2dl8feJqw4Kv99kXRbIrUTNizWWTxEw/view?usp=drivesdk",
-  "times": [
-   "2026-11-28T15:00:00+00:00",
-   "2026-12-12T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "DUHA",
-  "ml": "ളുഹാ: 360 സദഖക്ക് രണ്ട് റക്അത്ത്",
-  "en": "Duha: two rak'ahs for 360 charities",
-  "link": "https://drive.google.com/file/d/13UAzSHoDgU0PqIDvnkItv4BDPx3BdXE8/view?usp=drivesdk",
-  "times": [
-   "2026-11-29T09:00:00+00:00",
-   "2026-12-12T09:00:00+00:00"
   ]
  },
  {
@@ -68,16 +58,6 @@
   ]
  },
  {
-  "keyword": "DEEDS",
-  "ml": "ദിവസവും നൂറ് സുബ്ഹാനല്ലാഹ്",
-  "en": "",
-  "link": "https://drive.google.com/file/d/1U-1a27lPkuVk9L3b77zZetlwrafAmNpJ/view?usp=drivesdk",
-  "times": [
-   "2026-11-27T15:00:00+00:00",
-   "2026-12-05T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "NABI",
   "ml": "നമ്മുടെ സ്വലാത്ത്, നബി ﷺ യിലേക്ക്",
   "en": "",
@@ -87,12 +67,12 @@
   ]
  },
  {
-  "keyword": "RIDA",
-  "ml": "റളീതു: 3 വരി, സ്വർഗത്തിലേക്ക്",
-  "en": "Radhitu: the 3 lines",
-  "link": "https://drive.google.com/file/d/1n-DSedB3xNuCujPZvZ7YGHslcvGUEIpV/view?usp=drivesdk",
+  "keyword": "ISLAM",
+  "ml": "ഇസ്‌ലാമിന്റെ ഏഴ് വേലികൾ",
+  "en": "Islam's seven fences",
+  "link": "https://drive.google.com/file/d/1ew-9NYh7DDrq0mB47wY8O851PtgwdIst/view?usp=drivesdk",
   "times": [
-   "2026-11-30T09:00:00+00:00"
+   "2026-11-30T15:00:00+00:00"
   ]
  },
  {
@@ -103,6 +83,80 @@
   "times": [
    "2026-11-28T12:00:00+00:00",
    "2026-11-29T12:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "DUHA",
+  "ml": "ളുഹാ: 360 സദഖക്ക് രണ്ട് റക്അത്ത്",
+  "en": "Duha: two rak'ahs for 360 charities",
+  "link": "https://drive.google.com/file/d/13UAzSHoDgU0PqIDvnkItv4BDPx3BdXE8/view?usp=drivesdk",
+  "times": [
+   "2026-11-29T09:00:00+00:00",
+   "2026-12-12T09:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "SABR",
+  "ml": "നഷ്ടം വരുമ്പോൾ",
+  "en": "When loss comes",
+  "link": "https://drive.google.com/file/d/1T3zPalbgwFFjy1glx57C1hJ8orShcXmx/view?usp=drivesdk",
+  "times": [
+   "2026-11-21T00:00:00+00:00",
+   "2026-11-23T09:00:00+00:00",
+   "2026-11-23T12:00:00+00:00",
+   "2026-11-29T09:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "IBAD",
+  "ml": "ഇബാദുർറഹ്മാൻ: 12 അടയാളങ്ങൾ",
+  "en": "The 12 signs of the servants of the Most Merciful",
+  "link": "https://drive.google.com/file/d/1w2dl8feJqw4Kv99kXRbIrUTNizWWTxEw/view?usp=drivesdk",
+  "times": [
+   "2026-11-28T15:00:00+00:00",
+   "2026-12-12T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "QURAN",
+  "ml": "ഖുർആൻ ഓതുമ്പോൾ: കൂലിയും തുടങ്ങേണ്ട വിധവും",
+  "en": "Reading the Quran",
+  "link": "https://drive.google.com/file/d/1fuNLMqo3qBWIWkWKsJ6flDT4rnsuOOrn/view?usp=drive_link",
+  "times": [
+   "2026-11-16T00:00:00+00:00",
+   "2026-11-28T13:15:00+00:00"
+  ]
+ },
+ {
+  "keyword": "RIVER",
+  "ml": "അൽ കൗസർ: അർത്ഥവും ആ നദിയും",
+  "en": "Al-Kawthar: its meaning, and the river",
+  "link": "https://drive.google.com/file/d/1XM_xtDccZSylgA08FdYW4LbU4eG9D-Vp/view?usp=drivesdk",
+  "times": [
+   "2026-11-20T00:00:00+00:00",
+   "2026-11-28T06:30:00+00:00"
+  ]
+ },
+ {
+  "keyword": "DEEDS",
+  "ml": "ദിവസവും നൂറ് സുബ്ഹാനല്ലാഹ്",
+  "en": "",
+  "link": "https://drive.google.com/file/d/1U-1a27lPkuVk9L3b77zZetlwrafAmNpJ/view?usp=drivesdk",
+  "times": [
+   "2026-11-27T15:00:00+00:00",
+   "2026-12-05T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "SALAWAT",
+  "ml": "സ്വലാത്ത്: ചൊല്ലേണ്ട വിധവും പ്രതിഫലവും",
+  "en": "",
+  "link": "https://drive.google.com/file/d/1LVnf05qK_e9n4WKxgKFRF-VF-2BC8UwR/view?usp=drive_link",
+  "times": [
+   "2026-11-12T00:00:00+00:00",
+   "2026-11-26T15:00:00+00:00",
+   "2026-11-27T15:00:00+00:00",
+   "2026-12-04T15:00:00+00:00"
   ]
  },
  {
@@ -146,18 +200,6 @@
   "times": [
    "2026-11-26T15:00:00+00:00",
    "2026-12-09T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "SALAWAT",
-  "ml": "സ്വലാത്ത്: ചൊല്ലേണ്ട വിധവും പ്രതിഫലവും",
-  "en": "",
-  "link": "https://drive.google.com/file/d/1LVnf05qK_e9n4WKxgKFRF-VF-2BC8UwR/view?usp=drive_link",
-  "times": [
-   "2026-11-12T00:00:00+00:00",
-   "2026-11-26T15:00:00+00:00",
-   "2026-11-27T15:00:00+00:00",
-   "2026-12-04T15:00:00+00:00"
   ]
  },
  {
@@ -275,18 +317,6 @@
   ]
  },
  {
-  "keyword": "SABR",
-  "ml": "നഷ്ടം വരുമ്പോൾ",
-  "en": "When loss comes",
-  "link": "https://drive.google.com/file/d/1T3zPalbgwFFjy1glx57C1hJ8orShcXmx/view?usp=drivesdk",
-  "times": [
-   "2026-11-21T00:00:00+00:00",
-   "2026-11-23T09:00:00+00:00",
-   "2026-11-23T12:00:00+00:00",
-   "2026-11-29T09:00:00+00:00"
-  ]
- },
- {
   "keyword": "SAFE",
   "ml": "രാവിലെയും വൈകുന്നേരവും: 5 സംരക്ഷണ ദിക്റുകൾ",
   "en": "",
@@ -348,16 +378,6 @@
   ]
  },
  {
-  "keyword": "RIVER",
-  "ml": "അൽ കൗസർ: അർത്ഥവും ആ നദിയും",
-  "en": "Al-Kawthar: its meaning, and the river",
-  "link": "https://drive.google.com/file/d/1XM_xtDccZSylgA08FdYW4LbU4eG9D-Vp/view?usp=drivesdk",
-  "times": [
-   "2026-11-20T00:00:00+00:00",
-   "2026-11-28T06:30:00+00:00"
-  ]
- },
- {
   "keyword": "BOTH",
   "ml": "ഇരുലോകത്തും നന്മ",
   "en": "Good in both worlds: the dua he ﷺ made most",
@@ -395,16 +415,6 @@
   "times": [
    "2026-11-17T00:00:00+00:00",
    "2026-12-08T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "QURAN",
-  "ml": "ഖുർആൻ ഓതുമ്പോൾ: കൂലിയും തുടങ്ങേണ്ട വിധവും",
-  "en": "Reading the Quran",
-  "link": "https://drive.google.com/file/d/1fuNLMqo3qBWIWkWKsJ6flDT4rnsuOOrn/view?usp=drive_link",
-  "times": [
-   "2026-11-16T00:00:00+00:00",
-   "2026-11-28T13:15:00+00:00"
   ]
  },
  {
