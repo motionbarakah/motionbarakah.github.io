@@ -80,10 +80,10 @@
   ]
  },
  {
-  "keyword": "GLOW",
-  "ml": "30 ദിവസം GLOW UP",
-  "en": "30-day glow up",
-  "link": "https://drive.google.com/file/d/1lot_BDah7tUzAKybrOuP4Yp9L_MJCt1_/view?usp=drivesdk",
+  "keyword": "HEAVY",
+  "ml": "തുലാസിൽ ഭാരമുള്ള വാക്കുകൾ",
+  "en": "Heavy on the scale",
+  "link": "https://drive.google.com/file/d/1oY1W-upaWty1qOjgJHIbm-VowvVsS8C7/view?usp=drivesdk",
   "times": [
    "2026-12-05T15:00:00+00:00"
   ]
@@ -96,6 +96,24 @@
   "times": [
    "2026-12-04T09:00:00+00:00",
    "2026-12-04T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "GLOW",
+  "ml": "30 ദിവസം GLOW UP",
+  "en": "30-day glow up",
+  "link": "https://drive.google.com/file/d/1lot_BDah7tUzAKybrOuP4Yp9L_MJCt1_/view?usp=drivesdk",
+  "times": [
+   "2026-12-04T12:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "JUMUA",
+  "ml": "വെള്ളിയാഴ്ചയുടെ സുന്നത്തുകൾ",
+  "en": "The sunnahs of Friday",
+  "link": "https://drive.google.com/file/d/1QrW35q-qt5Y5x_m4AQmIgP4MtR7Y0F9d/view?usp=drivesdk",
+  "times": [
+   "2026-12-03T15:00:00+00:00"
   ]
  },
  {
@@ -114,6 +132,17 @@
   "link": "https://drive.google.com/file/d/1kAg3CL_JE9KYpdxWFIbPzw76NXfpGGbA/view?usp=drivesdk",
   "times": [
    "2026-11-30T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "STEADY",
+  "ml": "ചെറിയ അമലുകൾ, മുടങ്ങാതെ",
+  "en": "Small deeds, kept steady",
+  "link": "https://drive.google.com/file/d/1XewZfEmYR3HHAIVy2TnvkydmxQr5fOd6/view?usp=drivesdk",
+  "times": [
+   "2026-11-09T00:00:00+00:00",
+   "2026-11-30T04:30:00+00:00",
+   "2026-12-01T15:00:00+00:00"
   ]
  },
  {
@@ -532,17 +561,6 @@
    "2026-11-11T00:00:00+00:00",
    "2026-12-03T11:00:00+00:00",
    "2026-12-14T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "STEADY",
-  "ml": "ചെറിയ അമലുകൾ, മുടങ്ങാതെ",
-  "en": "Small deeds, kept steady",
-  "link": "https://drive.google.com/file/d/1XewZfEmYR3HHAIVy2TnvkydmxQr5fOd6/view?usp=drivesdk",
-  "times": [
-   "2026-11-09T00:00:00+00:00",
-   "2026-11-30T04:30:00+00:00",
-   "2026-12-01T15:00:00+00:00"
   ]
  },
  {
