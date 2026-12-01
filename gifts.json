@@ -40,15 +40,6 @@
   ]
  },
  {
-  "keyword": "AHAD",
-  "ml": "സൂറത്തുൽ ഇഖ്‌ലാസ്",
-  "en": "Surah al-Ikhlas",
-  "link": "https://drive.google.com/file/d/1mFeDBSojZpxp9s3mfVmn_U0Ym8iNaGlW/view?usp=drivesdk",
-  "times": [
-   "2026-12-17T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "JUMUA",
   "ml": "വെള്ളിയാഴ്ചയുടെ സുന്നത്തുകൾ",
   "en": "The sunnahs of Friday",
@@ -56,16 +47,6 @@
   "times": [
    "2026-12-03T15:00:00+00:00",
    "2026-12-17T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "LOVED",
-  "ml": "ആരെയാണ് അല്ലാഹു സ്നേഹിക്കുന്നത്",
-  "en": "Whom Allah loves",
-  "link": "https://drive.google.com/file/d/1C6tZCdRKSv2Nx0bDK1lf2w9Qp_spClbN/view?usp=drivesdk",
-  "times": [
-   "2026-12-01T09:00:00+00:00",
-   "2026-12-14T09:00:00+00:00"
   ]
  },
  {
@@ -88,12 +69,30 @@
   ]
  },
  {
+  "keyword": "MUSK",
+  "ml": "നല്ല കൂട്ട്",
+  "en": "Good company",
+  "link": "https://drive.google.com/file/d/1tCk06OopDDVbqNOwDmXFaak2pdQZHLjY/view?usp=drivesdk",
+  "times": [
+   "2026-12-06T12:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "HEAVY",
   "ml": "തുലാസിൽ ഭാരമുള്ള വാക്കുകൾ",
   "en": "Heavy on the scale",
   "link": "https://drive.google.com/file/d/1oY1W-upaWty1qOjgJHIbm-VowvVsS8C7/view?usp=drivesdk",
   "times": [
    "2026-12-05T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "AHAD",
+  "ml": "സൂറത്തുൽ ഇഖ്‌ലാസ്",
+  "en": "Surah al-Ikhlas",
+  "link": "https://drive.google.com/file/d/1mFeDBSojZpxp9s3mfVmn_U0Ym8iNaGlW/view?usp=drivesdk",
+  "times": [
+   "2026-12-05T12:00:00+00:00"
   ]
  },
  {
@@ -131,6 +130,27 @@
   "link": "https://drive.google.com/file/d/1DGucmpS3-jf-vM2mnG0liiyoCFoReZ2i/view?usp=drivesdk",
   "times": [
    "2026-12-03T12:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "LOVED",
+  "ml": "ആരെയാണ് അല്ലാഹു സ്നേഹിക്കുന്നത്",
+  "en": "Whom Allah loves",
+  "link": "https://drive.google.com/file/d/1C6tZCdRKSv2Nx0bDK1lf2w9Qp_spClbN/view?usp=drivesdk",
+  "times": [
+   "2026-12-01T09:00:00+00:00",
+   "2026-12-14T09:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "CHECK",
+  "ml": "ഹദീസ് പരിശോധിക്കാം",
+  "en": "",
+  "link": "https://drive.google.com/file/d/12gbyWdsebFz5YFQ2OwESkBxA-ApLtFGW/view?usp=drivesdk",
+  "times": [
+   "2026-11-27T09:00:00+00:00",
+   "2026-12-01T09:00:00+00:00",
+   "2026-12-06T15:00:00+00:00"
   ]
  },
  {
@@ -285,17 +305,6 @@
    "2026-11-21T00:00:00+00:00",
    "2026-11-25T12:00:00+00:00",
    "2026-11-27T12:00:00+00:00"
-  ]
- },
- {
-  "keyword": "CHECK",
-  "ml": "ഹദീസ് പരിശോധിക്കാം",
-  "en": "",
-  "link": "https://drive.google.com/file/d/12gbyWdsebFz5YFQ2OwESkBxA-ApLtFGW/view?usp=drivesdk",
-  "times": [
-   "2026-11-27T09:00:00+00:00",
-   "2026-12-01T09:00:00+00:00",
-   "2026-12-06T15:00:00+00:00"
   ]
  },
  {
