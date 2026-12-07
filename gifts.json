@@ -38,6 +38,15 @@
   ]
  },
  {
+  "keyword": "SHIFA",
+  "ml": "രോഗിയെ കാണാൻ പോകുമ്പോൾ",
+  "en": "Visiting the sick",
+  "link": "https://drive.google.com/file/d/1meOWOr287D9QYS2THePdbO9B5jExeTy5/view?usp=drivesdk",
+  "times": [
+   "2026-12-08T12:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "FOAM",
   "ml": "100-ന്റെ ദിക്റുകൾ",
   "en": "The hundreds",
@@ -52,7 +61,7 @@
   "en": "Allah's shade",
   "link": "https://drive.google.com/file/d/1bdlj4bf3tLwoj_7QhSeNa00wHgCxidKB/view?usp=drivesdk",
   "times": [
-   "2026-12-07T12:00:00+00:00"
+   "2026-12-07T09:00:00+00:00"
   ]
  },
  {
@@ -62,6 +71,28 @@
   "link": "https://drive.google.com/file/d/1GYl0tdYAARcYIS5cH2XgAjX6NhiPyF9b/view?usp=drivesdk",
   "times": [
    "2026-12-06T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "CHECK",
+  "ml": "ഹദീസ് പരിശോധിക്കാം",
+  "en": "",
+  "link": "https://drive.google.com/file/d/12gbyWdsebFz5YFQ2OwESkBxA-ApLtFGW/view?usp=drivesdk",
+  "times": [
+   "2026-11-27T09:00:00+00:00",
+   "2026-12-01T09:00:00+00:00",
+   "2026-12-06T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "FOUR",
+  "ml": "നാല് നന്മകൾ, ഒരു ദിവസം",
+  "en": "Four good deeds, one day",
+  "link": "https://drive.google.com/file/d/1LkQZrq5YQnRDsd70XKDgdvCI6WQBfCYs/view?usp=drive_link",
+  "times": [
+   "2026-11-19T00:00:00+00:00",
+   "2026-12-06T09:45:00+00:00",
+   "2026-12-20T15:00:00+00:00"
   ]
  },
  {
@@ -79,6 +110,28 @@
   "en": "Heavy on the scale",
   "link": "https://drive.google.com/file/d/1oY1W-upaWty1qOjgJHIbm-VowvVsS8C7/view?usp=drivesdk",
   "times": [
+   "2026-12-05T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "DEEDS",
+  "ml": "ദിവസവും നൂറ് സുബ്ഹാനല്ലാഹ്",
+  "en": "",
+  "link": "https://drive.google.com/file/d/1U-1a27lPkuVk9L3b77zZetlwrafAmNpJ/view?usp=drivesdk",
+  "times": [
+   "2026-11-27T15:00:00+00:00",
+   "2026-12-05T15:00:00+00:00",
+   "2026-12-18T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "JANNA",
+  "ml": "സ്വർഗം ചോദിക്കാൻ",
+  "en": "Asking for Paradise",
+  "link": "https://drive.google.com/file/d/1VV5AZpcKNuwXCn9y2NISFDyxT1xOzq62/view?usp=drivesdk",
+  "times": [
+   "2026-11-21T00:00:00+00:00",
+   "2026-11-23T15:00:00+00:00",
    "2026-12-05T15:00:00+00:00"
   ]
  },
@@ -328,17 +381,6 @@
   ]
  },
  {
-  "keyword": "CHECK",
-  "ml": "ഹദീസ് പരിശോധിക്കാം",
-  "en": "",
-  "link": "https://drive.google.com/file/d/12gbyWdsebFz5YFQ2OwESkBxA-ApLtFGW/view?usp=drivesdk",
-  "times": [
-   "2026-11-27T09:00:00+00:00",
-   "2026-12-01T09:00:00+00:00",
-   "2026-12-06T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "PURE",
   "ml": "ഇന്ന് രാത്രി ഈ 10 ചോദ്യങ്ങൾ",
   "en": "Ten questions for tonight",
@@ -447,17 +489,6 @@
   ]
  },
  {
-  "keyword": "DEEDS",
-  "ml": "ദിവസവും നൂറ് സുബ്ഹാനല്ലാഹ്",
-  "en": "",
-  "link": "https://drive.google.com/file/d/1U-1a27lPkuVk9L3b77zZetlwrafAmNpJ/view?usp=drivesdk",
-  "times": [
-   "2026-11-27T15:00:00+00:00",
-   "2026-12-05T15:00:00+00:00",
-   "2026-12-18T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "BISMI",
   "ml": "വാതിൽക്കലും പ്ലേറ്റിലും",
   "en": "At the door and the plate",
@@ -550,17 +581,6 @@
   ]
  },
  {
-  "keyword": "JANNA",
-  "ml": "സ്വർഗം ചോദിക്കാൻ",
-  "en": "Asking for Paradise",
-  "link": "https://drive.google.com/file/d/1VV5AZpcKNuwXCn9y2NISFDyxT1xOzq62/view?usp=drivesdk",
-  "times": [
-   "2026-11-21T00:00:00+00:00",
-   "2026-11-23T15:00:00+00:00",
-   "2026-12-05T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "LIGHT",
   "ml": "അവിടുന്ന് കൊതിച്ചവർ: വെളിച്ചവും സ്നേഹവും",
   "en": "Those he longed for",
@@ -594,17 +614,6 @@
   ]
  },
  {
-  "keyword": "FOUR",
-  "ml": "നാല് നന്മകൾ, ഒരു ദിവസം",
-  "en": "Four good deeds, one day",
-  "link": "https://drive.google.com/file/d/1LkQZrq5YQnRDsd70XKDgdvCI6WQBfCYs/view?usp=drive_link",
-  "times": [
-   "2026-11-19T00:00:00+00:00",
-   "2026-12-06T09:45:00+00:00",
-   "2026-12-20T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "RACE",
   "ml": "വീട്ടിൽ അവിടുന്ന് ﷺ: സ്നേഹമുള്ള ആറ് ശീലങ്ങൾ",
   "en": "At home with him ﷺ: six loving habits",
@@ -635,6 +644,17 @@
    "2026-11-13T00:00:00+00:00",
    "2026-12-10T10:30:00+00:00",
    "2026-12-31T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "DHIKR",
+  "ml": "നമസ്കാരം കഴിഞ്ഞാൽ",
+  "en": "After salah",
+  "link": "https://drive.google.com/file/d/1IMutDDvK5SyEYLKz1fzWE5sEt-0QBkBc/view?usp=drivesdk",
+  "times": [
+   "2026-11-08T00:00:00+00:00",
+   "2026-12-09T12:10:00+00:00",
+   "2026-12-28T15:00:00+00:00"
   ]
  },
  {
