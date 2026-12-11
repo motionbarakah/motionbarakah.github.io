@@ -20,6 +20,15 @@
   ]
  },
  {
+  "keyword": "HISN",
+  "ml": "കാവലിന്റെ ദിക്ർ",
+  "en": "The shield dhikr",
+  "link": "https://drive.google.com/file/d/1bjnRPbVQwKYP-BS8JzEsR6cyerDmej6E/view?usp=drivesdk",
+  "times": [
+   "2026-12-14T15:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "SUBHANALLAH",
   "ml": "നമസ്കാരം കഴിഞ്ഞാൽ",
   "en": "After salah",
@@ -65,11 +74,38 @@
   ]
  },
  {
+  "keyword": "WUDU",
+  "ml": "വുദുവും അതിന് ശേഷവും",
+  "en": "Wudu, and what comes after it",
+  "link": "https://drive.google.com/file/d/1DmZ7Mtx3-t3jy-NylR2CFwPDvWovloR7/view?usp=drivesdk",
+  "times": [
+   "2026-11-11T00:00:00+00:00",
+   "2026-11-25T15:00:00+00:00",
+   "2026-12-02T15:00:00+00:00",
+   "2026-12-11T09:45:00+00:00",
+   "2026-12-12T15:00:00+00:00",
+   "2026-12-30T15:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "CAVE",
   "ml": "കഹ്ഫിന്റെ ആദ്യത്തെ 10 ആയത്തുകൾ",
   "en": "The first ten of al-Kahf",
   "link": "https://drive.google.com/file/d/1TwS6FvkpGjy4dwLAz89TF_mlpqebY4Or/view?usp=drivesdk",
   "times": [
+   "2026-12-10T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "SALAWAT",
+  "ml": "സ്വലാത്ത്: ചൊല്ലേണ്ട വിധവും പ്രതിഫലവും",
+  "en": "",
+  "link": "https://drive.google.com/file/d/1LVnf05qK_e9n4WKxgKFRF-VF-2BC8UwR/view?usp=drive_link",
+  "times": [
+   "2026-11-12T00:00:00+00:00",
+   "2026-11-26T15:00:00+00:00",
+   "2026-11-27T15:00:00+00:00",
+   "2026-12-04T15:00:00+00:00",
    "2026-12-10T15:00:00+00:00"
   ]
  },
@@ -372,19 +408,6 @@
   ]
  },
  {
-  "keyword": "SALAWAT",
-  "ml": "സ്വലാത്ത്: ചൊല്ലേണ്ട വിധവും പ്രതിഫലവും",
-  "en": "",
-  "link": "https://drive.google.com/file/d/1LVnf05qK_e9n4WKxgKFRF-VF-2BC8UwR/view?usp=drive_link",
-  "times": [
-   "2026-11-12T00:00:00+00:00",
-   "2026-11-26T15:00:00+00:00",
-   "2026-11-27T15:00:00+00:00",
-   "2026-12-04T15:00:00+00:00",
-   "2026-12-10T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "GLOW",
   "ml": "30 ദിവസം GLOW UP",
   "en": "30-day glow up",
@@ -461,20 +484,6 @@
   "times": [
    "2026-12-02T15:00:00+00:00",
    "2026-12-23T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "WUDU",
-  "ml": "വുദുവും അതിന് ശേഷവും",
-  "en": "Wudu, and what comes after it",
-  "link": "https://drive.google.com/file/d/1DmZ7Mtx3-t3jy-NylR2CFwPDvWovloR7/view?usp=drivesdk",
-  "times": [
-   "2026-11-11T00:00:00+00:00",
-   "2026-11-25T15:00:00+00:00",
-   "2026-12-02T15:00:00+00:00",
-   "2026-12-11T09:45:00+00:00",
-   "2026-12-12T15:00:00+00:00",
-   "2026-12-30T15:00:00+00:00"
   ]
  },
  {
