@@ -47,30 +47,23 @@
   ]
  },
  {
-  "keyword": "MEAL",
-  "ml": "സുന്നത്തുള്ള ഭക്ഷണം: 6 സുന്നത്തുകളും ഒരു ദുആയും",
-  "en": "The sunnah table: 6 sunnahs and one dua",
-  "link": "https://drive.google.com/file/d/1_jy702RvApZf7Rtogp4w8v9mWCu3Q3Yb/view?usp=drivesdk",
+  "keyword": "NAMES",
+  "ml": "ഖുർആനിലെ അല്ലാഹുവിന്റെ നാമങ്ങൾ",
+  "en": "Allah's names in the Qur'an",
+  "link": "https://drive.google.com/file/d/1wg4_5ce2lmruIunsHXpzlcgBbYoXerTQ/view?usp=drivesdk",
   "times": [
-   "2026-12-12T09:00:00+00:00"
+   "2026-12-13T09:00:00+00:00"
   ]
  },
  {
-  "keyword": "TEN",
-  "ml": "നബി ﷺ പഠിപ്പിച്ച 4 സ്വലാത്തുകൾ",
-  "en": "The 4 salawat he taught",
-  "link": "https://drive.google.com/file/d/1_bPS7dTiZZ2cY0aZ_IrTYnO2jcPw2ZQG/view?usp=drivesdk",
+  "keyword": "IBAD",
+  "ml": "ഇബാദുർറഹ്മാൻ: 12 അടയാളങ്ങൾ",
+  "en": "The 12 signs of the servants of the Most Merciful",
+  "link": "https://drive.google.com/file/d/1w2dl8feJqw4Kv99kXRbIrUTNizWWTxEw/view?usp=drivesdk",
   "times": [
-   "2026-12-11T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "GOLD",
-  "ml": "ലാ ഹൗല: നബി ﷺ പഠിപ്പിച്ച 3 നേരങ്ങൾ",
-  "en": "La hawla: 3 moments he taught",
-  "link": "https://drive.google.com/file/d/1gWNRJIR5g33H5D9nA5pXNfU7F5nehp68/view?usp=drivesdk",
-  "times": [
-   "2026-12-11T09:45:00+00:00"
+   "2026-11-28T15:00:00+00:00",
+   "2026-12-12T15:00:00+00:00",
+   "2027-01-06T15:00:00+00:00"
   ]
  },
  {
@@ -85,6 +78,77 @@
    "2026-12-11T09:45:00+00:00",
    "2026-12-12T15:00:00+00:00",
    "2026-12-30T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "NIYYA",
+  "ml": "സാധാരണ കാര്യങ്ങൾ, പക്ഷേ ഇബാദത്ത്",
+  "en": "",
+  "link": "https://drive.google.com/file/d/1af32sFaEXh7yItyEA44Kf6A2rjxWHaWS/view?usp=drivesdk",
+  "times": [
+   "2026-11-22T00:00:00+00:00",
+   "2026-11-29T15:00:00+00:00",
+   "2026-12-12T12:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "MEAL",
+  "ml": "സുന്നത്തുള്ള ഭക്ഷണം: 6 സുന്നത്തുകളും ഒരു ദുആയും",
+  "en": "The sunnah table: 6 sunnahs and one dua",
+  "link": "https://drive.google.com/file/d/1_jy702RvApZf7Rtogp4w8v9mWCu3Q3Yb/view?usp=drivesdk",
+  "times": [
+   "2026-12-12T09:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "DUHA",
+  "ml": "ളുഹാ: 360 സദഖക്ക് രണ്ട് റക്അത്ത്",
+  "en": "Duha: two rak'ahs for 360 charities",
+  "link": "https://drive.google.com/file/d/13UAzSHoDgU0PqIDvnkItv4BDPx3BdXE8/view?usp=drivesdk",
+  "times": [
+   "2026-11-29T09:00:00+00:00",
+   "2026-12-12T09:00:00+00:00",
+   "2027-01-05T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "TEN",
+  "ml": "നബി ﷺ പഠിപ്പിച്ച 4 സ്വലാത്തുകൾ",
+  "en": "The 4 salawat he taught",
+  "link": "https://drive.google.com/file/d/1_bPS7dTiZZ2cY0aZ_IrTYnO2jcPw2ZQG/view?usp=drivesdk",
+  "times": [
+   "2026-12-11T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "ANGEL",
+  "ml": "മലക്കുകൾ കൂടെ പറയുന്ന മൂന്ന് നിമിഷങ്ങൾ",
+  "en": "Three moments the angels say it with you",
+  "link": "https://drive.google.com/file/d/1eQ04oWxGNuHzJ3PY1syGmexCcBekKsrI/view?usp=drive_link",
+  "times": [
+   "2026-11-17T00:00:00+00:00",
+   "2026-12-02T12:00:00+00:00",
+   "2026-12-11T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "FATIHA",
+  "ml": "ഫാതിഹ: ഓരോ വരിക്കും അല്ലാഹുവിന്റെ മറുപടി",
+  "en": "Al-Fatiha: Allah's reply to each line",
+  "link": "https://drive.google.com/file/d/16Gh3o0qCpF7psS-3-WBq8GNw3ggCcdmx/view?usp=drivesdk",
+  "times": [
+   "2026-11-13T00:00:00+00:00",
+   "2026-12-11T15:00:00+00:00",
+   "2026-12-31T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "GOLD",
+  "ml": "ലാ ഹൗല: നബി ﷺ പഠിപ്പിച്ച 3 നേരങ്ങൾ",
+  "en": "La hawla: 3 moments he taught",
+  "link": "https://drive.google.com/file/d/1gWNRJIR5g33H5D9nA5pXNfU7F5nehp68/view?usp=drivesdk",
+  "times": [
+   "2026-12-11T09:45:00+00:00"
   ]
  },
  {
@@ -497,17 +561,6 @@
   ]
  },
  {
-  "keyword": "ANGEL",
-  "ml": "മലക്കുകൾ കൂടെ പറയുന്ന മൂന്ന് നിമിഷങ്ങൾ",
-  "en": "Three moments the angels say it with you",
-  "link": "https://drive.google.com/file/d/1eQ04oWxGNuHzJ3PY1syGmexCcBekKsrI/view?usp=drive_link",
-  "times": [
-   "2026-11-17T00:00:00+00:00",
-   "2026-12-02T12:00:00+00:00",
-   "2026-12-11T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "MULK",
   "ml": "സൂറത്തുൽ മുൽക്ക്: ഹദീസുകളിലെ മഹത്വം",
   "en": "Surah al-Mulk in the hadith",
@@ -572,17 +625,6 @@
   ]
  },
  {
-  "keyword": "NIYYA",
-  "ml": "സാധാരണ കാര്യങ്ങൾ, പക്ഷേ ഇബാദത്ത്",
-  "en": "",
-  "link": "https://drive.google.com/file/d/1af32sFaEXh7yItyEA44Kf6A2rjxWHaWS/view?usp=drivesdk",
-  "times": [
-   "2026-11-22T00:00:00+00:00",
-   "2026-11-29T15:00:00+00:00",
-   "2026-12-12T12:00:00+00:00"
-  ]
- },
- {
   "keyword": "CALL",
   "ml": "കുടുംബബന്ധം ചേർക്കാൻ",
   "en": "Keeping the ties",
@@ -590,17 +632,6 @@
   "times": [
    "2026-11-28T12:00:00+00:00",
    "2026-11-29T12:00:00+00:00"
-  ]
- },
- {
-  "keyword": "DUHA",
-  "ml": "ളുഹാ: 360 സദഖക്ക് രണ്ട് റക്അത്ത്",
-  "en": "Duha: two rak'ahs for 360 charities",
-  "link": "https://drive.google.com/file/d/13UAzSHoDgU0PqIDvnkItv4BDPx3BdXE8/view?usp=drivesdk",
-  "times": [
-   "2026-11-29T09:00:00+00:00",
-   "2026-12-12T09:00:00+00:00",
-   "2027-01-05T15:00:00+00:00"
   ]
  },
  {
@@ -613,17 +644,6 @@
    "2026-11-23T09:00:00+00:00",
    "2026-11-23T12:00:00+00:00",
    "2026-11-29T09:00:00+00:00"
-  ]
- },
- {
-  "keyword": "IBAD",
-  "ml": "ഇബാദുർറഹ്മാൻ: 12 അടയാളങ്ങൾ",
-  "en": "The 12 signs of the servants of the Most Merciful",
-  "link": "https://drive.google.com/file/d/1w2dl8feJqw4Kv99kXRbIrUTNizWWTxEw/view?usp=drivesdk",
-  "times": [
-   "2026-11-28T15:00:00+00:00",
-   "2026-12-12T15:00:00+00:00",
-   "2027-01-06T15:00:00+00:00"
   ]
  },
  {
@@ -736,17 +756,6 @@
    "2026-11-15T00:00:00+00:00",
    "2026-12-15T09:00:00+00:00",
    "2027-01-02T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "FATIHA",
-  "ml": "ഫാതിഹ: ഓരോ വരിക്കും അല്ലാഹുവിന്റെ മറുപടി",
-  "en": "Al-Fatiha: Allah's reply to each line",
-  "link": "https://drive.google.com/file/d/16Gh3o0qCpF7psS-3-WBq8GNw3ggCcdmx/view?usp=drivesdk",
-  "times": [
-   "2026-11-13T00:00:00+00:00",
-   "2026-12-11T15:00:00+00:00",
-   "2026-12-31T15:00:00+00:00"
   ]
  }
 ]
