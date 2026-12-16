@@ -39,22 +39,22 @@
   ]
  },
  {
+  "keyword": "HALAL",
+  "ml": "ഹലാലായ രിസ്ഖിന് അഞ്ച് ദുആകൾ",
+  "en": "5 duas for halal rizq",
+  "link": "https://drive.google.com/file/d/1kLHCwv56n_Q1UJkfq-SVP_sP4cKzOw3O/view?usp=drivesdk",
+  "times": [
+   "2026-12-17T12:35:00+00:00",
+   "2026-12-21T14:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "KHAIR",
   "ml": "മൂന്ന് അടയാളങ്ങൾ, ഓരോന്നിനും ഒരു ദുആ",
   "en": "The 3 signs, and a dua for each",
   "link": "https://drive.google.com/file/d/1p3TeZrJiZzRDclZNk4lrYElc0qnendlT/view?usp=drivesdk",
   "times": [
-   "2026-12-17T16:00:00+00:00"
-  ]
- },
- {
-  "keyword": "SAJDA",
-  "ml": "സുജൂദ് കൂട്ടാൻ അഞ്ച് സുന്നത്ത് വഴികൾ",
-  "en": "Five sunnah ways to add more sujood",
-  "link": "https://drive.google.com/file/d/1oiU1KAJ1X2BxyiwODvQx8KjdviiD78yn/view?usp=drivesdk",
-  "times": [
-   "2026-12-16T14:00:00+00:00",
-   "2026-12-16T16:00:00+00:00"
+   "2026-12-18T10:00:00+00:00"
   ]
  },
  {
@@ -64,6 +64,26 @@
   "link": "https://drive.google.com/file/d/1bjnRPbVQwKYP-BS8JzEsR6cyerDmej6E/view?usp=drivesdk",
   "times": [
    "2026-12-16T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "NIGHT",
+  "ml": "രാത്രിയുടെ അവസാന മൂന്നിലൊന്ന്",
+  "en": "The last third of the night",
+  "link": "https://drive.google.com/file/d/1C84uGRNNYH4PXR1rmj38G5Tp7LxJMH4k/view?usp=drivesdk",
+  "times": [
+   "2026-12-02T12:00:00+00:00",
+   "2026-12-16T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "SAJDA",
+  "ml": "സുജൂദ് കൂട്ടാൻ അഞ്ച് സുന്നത്ത് വഴികൾ",
+  "en": "Five sunnah ways to add more sujood",
+  "link": "https://drive.google.com/file/d/1oiU1KAJ1X2BxyiwODvQx8KjdviiD78yn/view?usp=drivesdk",
+  "times": [
+   "2026-12-16T14:00:00+00:00",
+   "2026-12-19T11:00:00+00:00"
   ]
  },
  {
@@ -468,7 +488,6 @@
   "link": "https://drive.google.com/file/d/1VV5AZpcKNuwXCn9y2NISFDyxT1xOzq62/view?usp=drivesdk",
   "times": [
    "2026-11-21T00:00:00+00:00",
-   "2026-11-23T15:00:00+00:00",
    "2026-12-05T15:00:00+00:00"
   ]
  },
@@ -597,16 +616,6 @@
   ]
  },
  {
-  "keyword": "NIGHT",
-  "ml": "രാത്രിയുടെ അവസാന മൂന്നിലൊന്ന്",
-  "en": "The last third of the night",
-  "link": "https://drive.google.com/file/d/1C84uGRNNYH4PXR1rmj38G5Tp7LxJMH4k/view?usp=drivesdk",
-  "times": [
-   "2026-12-02T12:00:00+00:00",
-   "2026-12-16T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "MULK",
   "ml": "സൂറത്തുൽ മുൽക്ക്: ഹദീസുകളിലെ മഹത്വം",
   "en": "Surah al-Mulk in the hadith",
@@ -684,7 +693,6 @@
   "link": "https://drive.google.com/file/d/1T3zPalbgwFFjy1glx57C1hJ8orShcXmx/view?usp=drivesdk",
   "times": [
    "2026-11-21T00:00:00+00:00",
-   "2026-11-23T12:00:00+00:00",
    "2026-11-29T09:00:00+00:00"
   ]
  },
