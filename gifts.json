@@ -1,5 +1,14 @@
 [
  {
+  "keyword": "BABY",
+  "ml": "കുഞ്ഞിന്റെ ആദ്യ ആഴ്ച: 6 ഹദീസുകൾ",
+  "en": "The baby's first week: 6 hadith",
+  "link": "https://drive.google.com/file/d/1dg7L1JbrkoyYuVYNHDN86a7htmfuN13y/view?usp=drivesdk",
+  "times": [
+   "2027-01-06T15:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "PRAY",
   "ml": "നമസ്കരിക്കുന്ന കുടുംബം: 5 ആയത്തുകൾ",
   "en": "A family that prays: 5 ayat",
@@ -33,6 +42,24 @@
   "link": "https://drive.google.com/file/d/1bNgDrLBMTS_GM1CSFC0Y8HRIghJGizz9/view?usp=drivesdk",
   "times": [
    "2027-01-02T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "KIDS",
+  "ml": "മക്കൾക്ക് വേണ്ടി ഒരു ദുആ",
+  "en": "A dua over your children",
+  "link": "https://drive.google.com/file/d/1-lGQpQ0kttJiPqYr13XbfDz0SJgg0XG9/view?usp=drivesdk",
+  "times": [
+   "2027-01-01T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "DAILY",
+  "ml": "സുഖമുള്ള ദിവസങ്ങളിൽ ചൊല്ലാൻ 4 ചെറിയ ദുആകൾ",
+  "en": "4 short duas for easy days",
+  "link": "https://drive.google.com/file/d/14LS8i-gLY2r1kroKP2-BpY9m5ztvC_DB/view?usp=drivesdk",
+  "times": [
+   "2026-12-31T15:00:00+00:00"
   ]
  },
  {
@@ -355,6 +382,19 @@
   ]
  },
  {
+  "keyword": "WUDU",
+  "ml": "വുദുവും അതിന് ശേഷവും",
+  "en": "Wudu, and what comes after it",
+  "link": "https://drive.google.com/file/d/1DmZ7Mtx3-t3jy-NylR2CFwPDvWovloR7/view?usp=drivesdk",
+  "times": [
+   "2026-11-11T00:00:00+00:00",
+   "2026-11-25T15:00:00+00:00",
+   "2026-12-02T15:00:00+00:00",
+   "2026-12-11T09:45:00+00:00",
+   "2026-12-12T15:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "NIYYA",
   "ml": "സാധാരണ കാര്യങ്ങൾ, പക്ഷേ ഇബാദത്ത്",
   "en": "",
@@ -404,6 +444,17 @@
   ]
  },
  {
+  "keyword": "ANGEL",
+  "ml": "മലക്കുകൾ കൂടെ പറയുന്ന മൂന്ന് നിമിഷങ്ങൾ",
+  "en": "Three moments the angels say it with you",
+  "link": "https://drive.google.com/file/d/1eQ04oWxGNuHzJ3PY1syGmexCcBekKsrI/view?usp=drive_link",
+  "times": [
+   "2026-11-17T00:00:00+00:00",
+   "2026-12-02T12:00:00+00:00",
+   "2026-12-11T15:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "GOLD",
   "ml": "ലാ ഹൗല: നബി ﷺ പഠിപ്പിച്ച 3 നേരങ്ങൾ",
   "en": "La hawla: 3 moments he taught",
@@ -413,24 +464,24 @@
   ]
  },
  {
-  "keyword": "WUDU",
-  "ml": "വുദുവും അതിന് ശേഷവും",
-  "en": "Wudu, and what comes after it",
-  "link": "https://drive.google.com/file/d/1DmZ7Mtx3-t3jy-NylR2CFwPDvWovloR7/view?usp=drivesdk",
-  "times": [
-   "2026-11-11T00:00:00+00:00",
-   "2026-11-25T15:00:00+00:00",
-   "2026-12-02T15:00:00+00:00",
-   "2026-12-11T09:45:00+00:00",
-   "2026-12-12T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "CAVE",
   "ml": "കഹ്ഫിന്റെ ആദ്യത്തെ 10 ആയത്തുകൾ",
   "en": "The first ten of al-Kahf",
   "link": "https://drive.google.com/file/d/1TwS6FvkpGjy4dwLAz89TF_mlpqebY4Or/view?usp=drivesdk",
   "times": [
+   "2026-12-10T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "SALAWAT",
+  "ml": "സ്വലാത്ത്: ചൊല്ലേണ്ട വിധവും പ്രതിഫലവും",
+  "en": "",
+  "link": "https://drive.google.com/file/d/1LVnf05qK_e9n4WKxgKFRF-VF-2BC8UwR/view?usp=drive_link",
+  "times": [
+   "2026-11-12T00:00:00+00:00",
+   "2026-11-26T15:00:00+00:00",
+   "2026-11-27T15:00:00+00:00",
+   "2026-12-04T15:00:00+00:00",
    "2026-12-10T15:00:00+00:00"
   ]
  },
@@ -521,6 +572,18 @@
   ]
  },
  {
+  "keyword": "SPEND",
+  "ml": "രാവിലെ 7 ചെറിയ സദഖകൾ",
+  "en": "7 small sadaqas for the morning",
+  "link": "https://drive.google.com/file/d/1goNQOXBH0HQt72nQey1qNSw60IpjkUgm/view?usp=drivesdk",
+  "times": [
+   "2026-11-21T00:00:00+00:00",
+   "2026-11-24T15:00:00+00:00",
+   "2026-12-01T15:00:00+00:00",
+   "2026-12-08T15:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "SHIFA",
   "ml": "രോഗിയെ കാണാൻ പോകുമ്പോൾ",
   "en": "Visiting the sick",
@@ -559,6 +622,17 @@
   ]
  },
  {
+  "keyword": "MUSA",
+  "ml": "മൂസാ നബി (അ)യുടെ അഞ്ച് ദുആകൾ",
+  "en": "The five duas of Prophet Musa in the Qur'an, and the moment of each",
+  "link": "https://drive.google.com/file/d/1-L-CNLFnUEHvWanG5ghZXp5vvFYp9_AQ/view?usp=drivesdk",
+  "times": [
+   "2026-11-26T12:00:00+00:00",
+   "2026-12-01T12:00:00+00:00",
+   "2026-12-07T15:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "DUA",
   "ml": "ദുആ സ്വീകരിക്കപ്പെടുന്ന സമയങ്ങൾ",
   "en": "When dua is answered",
@@ -585,6 +659,17 @@
   "en": "The three Quls",
   "link": "https://drive.google.com/file/d/1GYl0tdYAARcYIS5cH2XgAjX6NhiPyF9b/view?usp=drivesdk",
   "times": [
+   "2026-12-06T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "CHECK",
+  "ml": "ഹദീസ് പരിശോധിക്കാം",
+  "en": "",
+  "link": "https://drive.google.com/file/d/12gbyWdsebFz5YFQ2OwESkBxA-ApLtFGW/view?usp=drivesdk",
+  "times": [
+   "2026-11-27T09:00:00+00:00",
+   "2026-12-01T09:00:00+00:00",
    "2026-12-06T15:00:00+00:00"
   ]
  },
@@ -627,6 +712,17 @@
   ]
  },
  {
+  "keyword": "JANNA",
+  "ml": "സ്വർഗം ചോദിക്കാൻ",
+  "en": "Asking for Paradise",
+  "link": "https://drive.google.com/file/d/1VV5AZpcKNuwXCn9y2NISFDyxT1xOzq62/view?usp=drivesdk",
+  "times": [
+   "2026-11-21T00:00:00+00:00",
+   "2026-11-23T15:00:00+00:00",
+   "2026-12-05T15:00:00+00:00"
+  ]
+ },
+ {
   "keyword": "SEVEN",
   "ml": "ഈ 7 കാര്യങ്ങൾ: കൂലിയും ആദ്യ ചുവടും",
   "en": "",
@@ -665,16 +761,13 @@
   ]
  },
  {
-  "keyword": "SALAWAT",
-  "ml": "സ്വലാത്ത്: ചൊല്ലേണ്ട വിധവും പ്രതിഫലവും",
+  "keyword": "NABI",
+  "ml": "നമ്മുടെ സ്വലാത്ത്, നബി ﷺ യിലേക്ക്",
   "en": "",
-  "link": "https://drive.google.com/file/d/1LVnf05qK_e9n4WKxgKFRF-VF-2BC8UwR/view?usp=drive_link",
+  "link": "https://drive.google.com/file/d/1QypvSXyeX3gRGcu70Uv-0VUI_Y4O9mb-/view?usp=drive_link",
   "times": [
-   "2026-11-12T00:00:00+00:00",
-   "2026-11-26T15:00:00+00:00",
-   "2026-11-27T15:00:00+00:00",
-   "2026-12-04T15:00:00+00:00",
-   "2026-12-10T15:00:00+00:00"
+   "2026-12-04T09:00:00+00:00",
+   "2026-12-04T15:00:00+00:00"
   ]
  },
  {
@@ -693,16 +786,6 @@
   "link": "https://drive.google.com/file/d/1mFeDBSojZpxp9s3mfVmn_U0Ym8iNaGlW/view?usp=drivesdk",
   "times": [
    "2026-12-04T09:00:00+00:00"
-  ]
- },
- {
-  "keyword": "NABI",
-  "ml": "നമ്മുടെ സ്വലാത്ത്, നബി ﷺ യിലേക്ക്",
-  "en": "",
-  "link": "https://drive.google.com/file/d/1QypvSXyeX3gRGcu70Uv-0VUI_Y4O9mb-/view?usp=drive_link",
-  "times": [
-   "2026-12-04T09:00:00+00:00",
-   "2026-12-04T15:00:00+00:00"
   ]
  },
  {
@@ -754,66 +837,12 @@
   ]
  },
  {
-  "keyword": "ANGEL",
-  "ml": "മലക്കുകൾ കൂടെ പറയുന്ന മൂന്ന് നിമിഷങ്ങൾ",
-  "en": "Three moments the angels say it with you",
-  "link": "https://drive.google.com/file/d/1eQ04oWxGNuHzJ3PY1syGmexCcBekKsrI/view?usp=drive_link",
-  "times": [
-   "2026-11-17T00:00:00+00:00",
-   "2026-12-02T12:00:00+00:00",
-   "2026-12-11T15:00:00+00:00"
-  ]
- },
- {
   "keyword": "MULK",
   "ml": "സൂറത്തുൽ മുൽക്ക്: ഹദീസുകളിലെ മഹത്വം",
   "en": "Surah al-Mulk in the hadith",
   "link": "https://drive.google.com/file/d/1WjOKITn2ucb8YC9M3xat3YO0_gxIK483/view?usp=drivesdk",
   "times": [
    "2026-12-01T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "SPEND",
-  "ml": "രാവിലെ 7 ചെറിയ സദഖകൾ",
-  "en": "7 small sadaqas for the morning",
-  "link": "https://drive.google.com/file/d/1goNQOXBH0HQt72nQey1qNSw60IpjkUgm/view?usp=drivesdk",
-  "times": [
-   "2026-11-21T00:00:00+00:00",
-   "2026-11-24T15:00:00+00:00",
-   "2026-12-01T15:00:00+00:00",
-   "2026-12-08T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "MUSA",
-  "ml": "മൂസാ നബി (അ)യുടെ അഞ്ച് ദുആകൾ",
-  "en": "The five duas of Prophet Musa in the Qur'an, and the moment of each",
-  "link": "https://drive.google.com/file/d/1-L-CNLFnUEHvWanG5ghZXp5vvFYp9_AQ/view?usp=drivesdk",
-  "times": [
-   "2026-11-26T12:00:00+00:00",
-   "2026-12-01T12:00:00+00:00",
-   "2026-12-07T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "CHECK",
-  "ml": "ഹദീസ് പരിശോധിക്കാം",
-  "en": "",
-  "link": "https://drive.google.com/file/d/12gbyWdsebFz5YFQ2OwESkBxA-ApLtFGW/view?usp=drivesdk",
-  "times": [
-   "2026-11-27T09:00:00+00:00",
-   "2026-12-01T09:00:00+00:00",
-   "2026-12-06T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "PURE",
-  "ml": "ഇന്ന് രാത്രി ഈ 10 ചോദ്യങ്ങൾ",
-  "en": "Ten questions for tonight",
-  "link": "https://drive.google.com/file/d/1kAg3CL_JE9KYpdxWFIbPzw76NXfpGGbA/view?usp=drivesdk",
-  "times": [
-   "2026-11-30T15:00:00+00:00"
   ]
  },
  {
@@ -825,6 +854,15 @@
    "2026-11-09T00:00:00+00:00",
    "2026-11-30T04:30:00+00:00",
    "2026-12-01T15:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "PURE",
+  "ml": "ഇന്ന് രാത്രി ഈ 10 ചോദ്യങ്ങൾ",
+  "en": "Ten questions for tonight",
+  "link": "https://drive.google.com/file/d/1kAg3CL_JE9KYpdxWFIbPzw76NXfpGGbA/view?usp=drivesdk",
+  "times": [
+   "2026-11-30T15:00:00+00:00"
   ]
  },
  {
@@ -847,6 +885,18 @@
   "times": [
    "2026-11-28T12:00:00+00:00",
    "2026-11-29T12:00:00+00:00"
+  ]
+ },
+ {
+  "keyword": "SABR",
+  "ml": "നഷ്ടം വരുമ്പോൾ",
+  "en": "When loss comes",
+  "link": "https://drive.google.com/file/d/1T3zPalbgwFFjy1glx57C1hJ8orShcXmx/view?usp=drivesdk",
+  "times": [
+   "2026-11-21T00:00:00+00:00",
+   "2026-11-23T09:00:00+00:00",
+   "2026-11-23T12:00:00+00:00",
+   "2026-11-29T09:00:00+00:00"
   ]
  },
  {
@@ -948,47 +998,6 @@
   "times": [
    "2026-11-20T00:00:00+00:00",
    "2026-11-24T12:00:00+00:00"
-  ]
- },
- {
-  "keyword": "JANNA",
-  "ml": "സ്വർഗം ചോദിക്കാൻ",
-  "en": "Asking for Paradise",
-  "link": "https://drive.google.com/file/d/1VV5AZpcKNuwXCn9y2NISFDyxT1xOzq62/view?usp=drivesdk",
-  "times": [
-   "2026-11-21T00:00:00+00:00",
-   "2026-11-23T15:00:00+00:00",
-   "2026-12-05T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "SABR",
-  "ml": "നഷ്ടം വരുമ്പോൾ",
-  "en": "When loss comes",
-  "link": "https://drive.google.com/file/d/1T3zPalbgwFFjy1glx57C1hJ8orShcXmx/view?usp=drivesdk",
-  "times": [
-   "2026-11-21T00:00:00+00:00",
-   "2026-11-23T09:00:00+00:00",
-   "2026-11-23T12:00:00+00:00",
-   "2026-11-29T09:00:00+00:00"
-  ]
- },
- {
-  "keyword": "KIDS",
-  "ml": "മക്കൾക്ക് വേണ്ടി ഒരു ദുആ",
-  "en": "A dua over your children",
-  "link": "https://drive.google.com/file/d/1-lGQpQ0kttJiPqYr13XbfDz0SJgg0XG9/view?usp=drivesdk",
-  "times": [
-   "2027-01-01T15:00:00+00:00"
-  ]
- },
- {
-  "keyword": "DAILY",
-  "ml": "സുഖമുള്ള ദിവസങ്ങളിൽ ചൊല്ലാൻ 4 ചെറിയ ദുആകൾ",
-  "en": "4 short duas for easy days",
-  "link": "https://drive.google.com/file/d/14LS8i-gLY2r1kroKP2-BpY9m5ztvC_DB/view?usp=drivesdk",
-  "times": [
-   "2026-12-31T15:00:00+00:00"
   ]
  }
 ]
